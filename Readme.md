@@ -1,6 +1,6 @@
-# ChatWeb v2
+# ChatWeb v3
 
-ChatWeb v2 is a real-time worldwide chat platform built with **HTML, CSS, JavaScript, and Firebase**.
+ChatWeb v3 is a real-time worldwide chat platform built with **HTML, CSS, JavaScript, and Firebase**.
 
 ## Features
 
