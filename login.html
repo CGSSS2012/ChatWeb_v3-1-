@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In | ChatWeb</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-header">
+        <a href="index.html" class="auth-logo">
+          <span>🌐</span>
+          <strong>ChatWeb</strong>
+        </a>
+        <h1>Welcome back</h1>
+        <p>Sign in to continue chatting with people around the world.</p>
+      </div>
+
+      <form id="loginForm" class="auth-form">
+        <div class="input-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="you@example.com"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+            required
+          >
+        </div>
+
+        <button type="submit" class="primary-btn auth-submit">
+          Log In
+        </button>
+      </form>
+
+      <div class="auth-divider">
+        <span>or</span>
+      </div>
+
+      <button id="googleLogin" class="secondary-btn auth-google">
+        Continue with Google
+      </button>
+
+      <div id="authError" class="auth-error"></div>
+
+      <div class="auth-footer">
+        <p>Don't have an account?</p>
+        <a href="signup.html">Create one</a>
+      </div>
+    </div>
+
+    <div class="auth-side">
+      <div class="auth-side-card">
+        <h2>Secure worldwide communication</h2>
+        <ul>
+          <li>Real-time global chat rooms</li>
+          <li>Private conversations</li>
+          <li>Secure Firebase authentication</li>
+          <li>Cross-device synchronization</li>
+          <li>Moderation and reporting tools</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>

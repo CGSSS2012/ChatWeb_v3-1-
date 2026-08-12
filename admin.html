@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatWeb | Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <div class="admin-page">
+    <div class="admin-header">
+      <div>
+        <h1>Admin Dashboard</h1>
+        <p class="small-text">Platform moderation and analytics</p>
+      </div>
+
+      <a href="chat.html" class="secondary-btn">Back to Chat</a>
+    </div>
+
+    <div class="admin-grid">
+      <div class="admin-card">
+        <h3>Total Users</h3>
+        <div id="totalUsers" class="admin-number">0</div>
+      </div>
+
+      <div class="admin-card">
+        <h3>Online Users</h3>
+        <div id="onlineCount" class="admin-number">0</div>
+      </div>
+
+      <div class="admin-card">
+        <h3>Public Rooms</h3>
+        <div id="roomCount" class="admin-number">6</div>
+      </div>
+
+      <div class="admin-card">
+        <h3>Reported Messages</h3>
+        <div id="reportCount" class="admin-number">0</div>
+      </div>
+    </div>
+
+    <div class="admin-section">
+      <h2>Online users</h2>
+      <div id="onlineUsersList" class="admin-list"></div>
+    </div>
+
+    <div class="admin-section">
+      <h2>Reported public messages</h2>
+      <div id="reportsList" class="admin-list"></div>
+    </div>
+
+    <div class="admin-section">
+      <h2>Room activity</h2>
+      <div id="roomActivity" class="admin-list"></div>
+    </div>
+  </div>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

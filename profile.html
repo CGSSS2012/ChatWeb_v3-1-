@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatWeb | Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <div class="profile-page">
+    <div class="profile-card">
+      <h1>Your Profile</h1>
+
+      <div class="profile-avatar-section">
+        <img id="avatar" class="profile-avatar-large" src="" alt="Avatar">
+      </div>
+
+      <div class="input-group">
+        <label>Username</label>
+        <input id="username" type="text" maxlength="20">
+      </div>
+
+      <div class="input-group">
+        <label>Bio</label>
+        <textarea id="bio" rows="4" maxlength="200"></textarea>
+      </div>
+
+      <div class="input-group">
+        <label>Country</label>
+        <input id="country" type="text">
+      </div>
+
+      <div class="input-group">
+        <label>Interests (comma separated)</label>
+        <input id="interests" type="text">
+      </div>
+
+      <div class="profile-actions">
+        <button id="saveProfile" class="primary-btn">Save Profile</button>
+        <a href="chat.html" class="secondary-btn">Back to Chat</a>
+      </div>
+
+      <div id="saveStatus" class="small-text"></div>
+    </div>
+  </div>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatWeb | Connect Worldwide</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <header class="navbar">
+    <div class="logo">
+      <span class="logo-icon">🌐</span>
+      <span class="logo-text">ChatWeb</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#guide">Guide</a>
+      <a href="login.html" class="nav-btn">Log In</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section class="hero-content">
+      <div class="badge">
+        <span>Real-time worldwide chat</span>
+      </div>
+
+      <h1>Talk to people around the world.</h1>
+
+      <p class="hero-description">
+        ChatWeb lets you connect with people globally through public rooms,
+        private conversations, and interest-based communities with secure
+        authentication and real-time messaging.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="signup.html" class="primary-btn">Create account</a>
+        <a href="login.html" class="secondary-btn">Sign in</a>
+      </div>
+
+      <div class="hero-note">
+        No fake activity indicators. All conversations are real and stored securely through Firebase.
+      </div>
+    </section>
+
+    <section class="hero-card">
+      <div class="card-header">
+        <div class="status-dot"></div>
+        <span>Getting started</span>
+      </div>
+
+      <div class="onboarding-preview">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div>
+            <strong>Create your account</strong>
+            <p>Sign up with email or Google.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <div>
+            <strong>Choose your username</strong>
+            <p>Pick a public username and profile.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <div>
+            <strong>Join a chat room</strong>
+            <p>Enter global or interest-based rooms.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">4</div>
+          <div>
+            <strong>Start chatting</strong>
+            <p>Send messages in real time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section id="features" class="features">
+    <h2>Features</h2>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🌍</div>
+        <h3>Global chat</h3>
+        <p>Join public chat rooms with users from around the world.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">💬</div>
+        <h3>Private messaging</h3>
+        <p>Have direct conversations with friends and contacts.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Real-time sync</h3>
+        <p>Messages appear instantly using Firebase Firestore.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Secure accounts</h3>
+        <p>Protected authentication with Firebase Authentication.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="guide">
+    <h2>First-time user guide</h2>
+
+    <div class="guide-container">
+      <div class="guide-step">
+        <h3>1. Create an account</h3>
+        <p>
+          Use the <strong>Create account</strong> button to register with your
+          email address or Google account.
+        </p>
+      </div>
+
+      <div class="guide-step">
+        <h3>2. Verify your profile</h3>
+        <p>
+          Choose a unique username and complete your basic profile details.
+        </p>
+      </div>
+
+      <div class="guide-step">
+        <h3>3. Join a public room</h3>
+        <p>
+          Enter the global room or browse topic-based communities such as AI,
+          gaming, technology, music, or languages.
+        </p>
+      </div>
+
+      <div class="guide-step">
+        <h3>4. Start a private conversation</h3>
+        <p>
+          Add friends or connect with other users and begin secure private
+          messaging.
+        </p>
+      </div>
+
+      <div class="guide-step">
+        <h3>5. Report abuse if needed</h3>
+        <p>
+          Use the built-in reporting system if you encounter spam, harassment,
+          or inappropriate content.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>ChatWeb v2 • Secure worldwide communication platform</p>
+  </footer>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatWeb | Private Messages</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <div class="chat-layout">
+    <!-- Conversations sidebar -->
+    <aside class="chat-sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon">💬</span>
+          <span class="logo-text">Private</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h4>Conversations</h4>
+
+        <div id="conversationList" class="conversation-list">
+          <!-- Real conversations loaded from Firestore -->
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <a href="chat.html" class="secondary-btn" style="text-decoration:none;text-align:center;display:block;">
+          Back to Public Chat
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main private chat -->
+    <main class="chat-main">
+      <header class="chat-header">
+        <div>
+          <h2 id="privateChatTitle">Select a conversation</h2>
+          <p id="privateChatStatus" class="small-text">
+            End-to-end conversation interface
+          </p>
+        </div>
+      </header>
+
+      <section id="privateMessages" class="messages-container">
+        <!-- Real private messages -->
+      </section>
+
+      <footer class="message-composer">
+        <textarea
+          id="privateMessageInput"
+          placeholder="Type a private message..."
+          rows="2"
+          maxlength="1000"
+        ></textarea>
+
+        <button id="privateSendBtn" class="primary-btn">
+          Send
+        </button>
+      </footer>
+    </main>
+
+    <!-- User search -->
+    <aside class="chat-right-panel">
+      <div class="panel-section">
+        <h3>Start a conversation</h3>
+
+        <input
+          id="userSearch"
+          type="text"
+          placeholder="Search username..."
+        >
+
+        <div id="searchResults" class="user-list">
+          <!-- Search results -->
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <h3>Privacy</h3>
+        <p class="small-text">
+          Private conversations are only visible to the participants and are
+          protected by Firebase security rules.
+        </p>
+      </div>
+    </aside>
+  </div>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="private-chat.js"></script>
+</body>
+</html>
